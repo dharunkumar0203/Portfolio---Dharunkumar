@@ -597,7 +597,7 @@
     status.className = "form-status pending";
 
     try {
-      await addDoc(collection(db, "contact"), message);
+      await addDoc(collection(db, "contacts"), message);
       form.reset();
       status.textContent = "Message sent. Thank you!";
       status.className = "form-status ok";
